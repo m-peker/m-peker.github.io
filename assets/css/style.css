@@ -495,3 +495,4 @@ a.lang-opt:hover { color: var(--ink); }
 .award__topic span { display: block; margin-bottom: 4px; font-size: 11.5px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-3); }
 .award__topic span + br, .award__topic span:not(:first-child) { margin-top: 10px; }
 .medal-icon { display: block; width: 34px; height: 42px; margin: -2px 0 20px; filter: drop-shadow(0 4px 6px rgba(16, 24, 40, .12)); }
+.trophy-icon { display: block; width: 36px; height: 40px; margin: -2px 0 22px; filter: drop-shadow(0 4px 6px rgba(16, 24, 40, .12)); }
