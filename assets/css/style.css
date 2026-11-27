@@ -319,6 +319,7 @@ a.pub:hover .arrow { background: var(--accent); color: #fff; }
 .medal { display: block; width: 40px; height: 40px; border-radius: 50%; margin-bottom: 22px; }
 .medal--silver { background: radial-gradient(circle at 35% 30%, #F4F5F7, #B9BEC7 70%); }
 .medal--bronze { background: radial-gradient(circle at 35% 30%, #F2D2B4, #B9773F 70%); }
+.medal--gold { background: radial-gradient(circle at 35% 30%, #FBEBB5, #C9A227 70%); }
 .medal--blue { background: radial-gradient(circle at 35% 30%, #C9D6FF, #2B59FF 75%); }
 .award h4 { font-size: 17px; font-weight: 600; letter-spacing: -0.015em; }
 .award p { margin-top: 4px; font-size: 14px; color: var(--ink-3); }
@@ -489,3 +490,5 @@ a.lang-opt:hover { color: var(--ink); }
   .post--feature { grid-template-columns: 1fr; grid-template-areas: "meta" "title" "text" "foot"; padding: 26px; }
   .post--feature h3 { font-size: 21px; }
 }
+
+.award__topic { margin-top: 12px !important; padding-top: 12px; border-top: 1px solid var(--line); font-size: 13.5px !important; line-height: 1.5; color: var(--ink-2) !important; }

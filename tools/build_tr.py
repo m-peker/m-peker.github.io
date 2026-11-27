@@ -294,8 +294,16 @@ PAIRS = [
     ('<h4>World’s Top 2% Scientists</h4>', '<h4>Dünyanın En Etkili %2 Bilim İnsanı</h4>'),
     ('<li><b>Career-long</b><span>Every year</span></li><li><b>Single-year</b><span>2020–2023</span></li>',
      '<li><b>Kariyer boyu</b><span>Her yıl</span></li><li><b>Yıllık</b><span>2020–2023</span></li>'),
-    ('<p class="awards__more">Also: 1st Prize, International Conference on Design, Research and Development (RDCONF) R&amp;D Awards 2022 · 3rd Prize, IDC Türkiye CIO Awards 2022 · 3rd Prize, RDCONF R&amp;D Awards 2022 &amp; 2023</p>',
-     '<p class="awards__more">Ayrıca: Uluslararası Tasarım, Araştırma ve Geliştirme Konferansı (RDCONF) Ar-Ge Ödülleri 2022 birincilik ödülü · IDC Türkiye CIO Ödülleri 2022 üçüncülük ödülü · RDCONF Ar-Ge Ödülleri 2022 ve 2023 üçüncülük ödülleri</p>'),
+    ('<p class="head__sub">RDCONF is the International Conference on Design, Research and Development.</p>',
+     '<p class="head__sub">RDCONF: Uluslararası Tasarım, Araştırma ve Geliştirme Konferansı.</p>'),
+    ('<h4>RDCONF R&amp;D Awards 2026</h4><p>2nd Prize</p><p class="award__topic">Best Software R&amp;D Project category</p>',
+     '<h4>RDCONF Ar-Ge Ödülleri 2026</h4><p>İkincilik</p><p class="award__topic">En İyi Yazılım Ar-Ge Projesi kategorisi</p>'),
+    ('<h4>RDCONF R&amp;D Awards 2022</h4><p>1st Prize</p><p class="award__topic">Transformer-based classification of internal business requests</p>',
+     '<h4>RDCONF Ar-Ge Ödülleri 2022</h4><p>Birincilik</p><p class="award__topic">Kurum içi iş taleplerinin Transformer tabanlı sınıflandırılması</p>'),
+    ('<h4>IDC Türkiye CIO Awards 2022</h4><p>3rd Prize</p><p class="award__topic">Future of Work: Human–Machine Collaboration</p>',
+     '<h4>IDC Türkiye CIO Ödülleri 2022</h4><p>Üçüncülük</p><p class="award__topic">Geleceğin Çalışma Modeli: İnsan–Makine İşbirliği</p>'),
+    ('<h4>RDCONF R&amp;D Awards 2022 &amp; 2023</h4><p>3rd Prize, twice</p><p class="award__topic">Mobile price-tag detection; emotion recognition with DAN and YOLOX</p>',
+     '<h4>RDCONF Ar-Ge Ödülleri 2022 ve 2023</h4><p>İki kez üçüncülük</p><p class="award__topic">Mobil fiyat etiketi tespiti; DAN ve YOLOX ile duygu tanıma</p>'),
 
     # ---- Funded projects ----
     ('<p class="eyebrow">Funding</p>', '<p class="eyebrow">Fonlama</p>'),
