@@ -298,11 +298,11 @@ PAIRS = [
      '<p class="head__sub">RDCONF: Uluslararası Tasarım, Araştırma ve Geliştirme Konferansı.</p>'),
     ('<h4>RDCONF R&amp;D Awards 2026</h4><p>2nd Prize</p><p class="award__topic">Best Software R&amp;D Project</p>',
      '<h4>RDCONF Ar-Ge Ödülleri 2026</h4><p>İkincilik</p><p class="award__topic">En İyi Yazılım Ar-Ge Projesi</p>'),
-    ('<h4>RDCONF R&amp;D Awards 2022</h4><p>1st Prize</p><p class="award__topic">Most Innovative Project, all sectors</p>',
+    ('<h4>RDCONF R&amp;D Awards 2022</h4><p>1st Prize</p><p class="award__topic">Most Innovative Project Across All Sectors</p>',
      '<h4>RDCONF Ar-Ge Ödülleri 2022</h4><p>Birincilik</p><p class="award__topic">Tüm Sektörlerde En İnovatif Proje</p>'),
     ('<h4>IDC Türkiye CIO Awards 2022</h4><p>3rd Prize</p><p class="award__topic">Future of Work: Human–Machine Collaboration</p>',
      '<h4>IDC Türkiye CIO Ödülleri 2022</h4><p>Üçüncülük</p><p class="award__topic">Geleceğin Çalışma Modeli: İnsan–Makine İşbirliği</p>'),
-    ('<h4>RDCONF R&amp;D Awards 2022 &amp; 2023</h4><p>3rd Prize, twice</p><p class="award__topic">2022 · Best Software R&amp;D Project, all sectors<br>2023 · Most Innovative Project, all sectors</p>',
+    ('<h4>RDCONF R&amp;D Awards 2022 &amp; 2023</h4><p>3rd Prize, twice</p><p class="award__topic">2022 · Best Software R&amp;D Project Across All Sectors<br>2023 · Most Innovative Project Across All Sectors</p>',
      '<h4>RDCONF Ar-Ge Ödülleri 2022 ve 2023</h4><p>İki kez üçüncülük</p><p class="award__topic">2022 · Tüm Sektörlerde En İyi Yazılım Ar-Ge Projesi<br>2023 · Tüm Sektörlerde En İnovatif Proje</p>'),
 
     # ---- Funded projects ----
