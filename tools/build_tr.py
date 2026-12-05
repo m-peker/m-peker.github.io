@@ -233,7 +233,8 @@ PAIRS = [
     ('<h4>Multi-camera fall detection system</h4>', '<h4>Çok kameralı düşme tespit sistemi</h4>'),
     ('<h4>Price tag inspection method</h4>', '<h4>Fiyat etiketi kontrol yöntemi</h4>'),
     ('<h4>Person counting system and method</h4>', '<h4>Kişi sayma sistemi ve yöntemi</h4>'),
-    ('<h4>Phase-locked RAG orchestration in embedded systems</h4>', '<h4>Gömülü sistemlerde faz kilitli RAG orkestrasyonu</h4>'),
+    ('<h4>Shelf monitoring system and method using a moving camera and multi-level reference images</h4>',
+     '<h4>Hareketli kamera ve çok seviyeli referans görüntüleri ile raf izleme sistemi ve yöntemi</h4>'),
     ('<p>Principal contributor', '<p>Ana katkı sahibi'),
     ('<p>Inventor<br>', '<p>Buluş sahibi<br>'),
 
